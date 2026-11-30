@@ -2,21 +2,141 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 60vh;
+
+  flex: 1;
+  padding: 50px 20px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 500px;
+
+  padding: 30px;
+
+  background-color: #151515;
+  border: 1px solid #303030;
+  border-radius: 10px;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-header h1 {
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.register-header h2 {
+  font-size: 20px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.register-header p {
+  font-size: 13px;
+  color: #888888;
 }
 
 .register-form {
   display: flex;
   flex-direction: column;
-  min-width: 400px;
-  padding: 20px;
-  border-radius: 8px;
-  background-color: rgb(39, 37, 37);
+  gap: 18px;
 }
 
-.register-form h1,
-h2,
-p {
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #dddddd;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 11px 12px;
+
+  background-color: #242424;
+  color: #ffffff;
+
+  border: 1px solid #3a3a3a;
+  border-radius: 5px;
+
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #e50914;
+}
+
+.form-group input::placeholder {
+  color: #777777;
+}
+
+.register-button {
+  width: 100%;
+  padding: 12px;
+
+  background-color: #e50914;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 5px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.register-button:hover {
+  background-color: #b80710;
+}
+
+.register-footer {
+  margin-top: 22px;
   text-align: center;
-  margin-bottom: 10px;
+}
+
+.register-footer p {
+  color: #888888;
+  font-size: 13px;
+}
+
+.register-footer a {
+  color: #e50914;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 550px) {
+  .register-card {
+    padding: 22px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
 }

@@ -24,7 +24,7 @@ $role = $_SESSION['role'] ?? 'Guest';
 
         <?php if ($role === 'Guest'): ?>
 
-            <a href="CineRent/guest/login.php" class="login-btn">Login</a>
+            <a href="guest/login.php" class="login-btn">Login</a>
 
             <a href="guest/register.php" class="register-btn">
                 Register
