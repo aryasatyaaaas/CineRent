@@ -55,7 +55,7 @@ $films = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
             <div class="button-section">
 
-                <a href="films.php" class="browse">
+                <a href="film-catalog.php" class="browse">
                     Browse Catalog
                 </a>
 
