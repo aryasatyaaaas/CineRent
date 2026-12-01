@@ -25,11 +25,13 @@ require_once __DIR__ . '/../includes/admin-auth.php'
             <h1>Manage Films</h1>
             <button>+Add New Film</button>
         </div>
+        <p class="backToDashboard"><a href="dashboard.php">Back to Dashboard</a></p>
+
 
         <form action="
         ">
             <input type="text" name="" id="searchMovie" placeholder="Search by title or director">
-            
+
         </form>
 
     </main>

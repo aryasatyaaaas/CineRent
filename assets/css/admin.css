@@ -58,6 +58,7 @@ h2 {
   padding: 25px;
   border: 1px solid #303030;
   border-radius: 15px;
+  margin-bottom: 20px;
 }
 
 .add-genre-form p {
@@ -75,6 +76,7 @@ h2 {
   background-color: #303030;
   border: none;
   border-radius: 5px;
+  color: white;
 }
 
 .add-genre-form button {
@@ -84,4 +86,125 @@ h2 {
   padding: 10px 20px;
   border-radius: 5px;
   cursor: pointer;
+}
+
+.backToDashboard {
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.backToDashboard a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+.backToDashboard a:hover {
+  text-decoration: underline;
+}
+
+.add-genre-form,
+.genre-list {
+  background: #151515;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.add-genre-form h3,
+.genre-list h3 {
+  margin-bottom: 8px;
+}
+
+.add-genre-form p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.add-genre-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.add-genre-form input {
+  width: 100%;
+  padding: 11px;
+  background: #242424;
+  color: white;
+  border: 1px solid #3a3a3a;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.add-genre-form button {
+  width: 100%;
+  padding: 11px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-genre-form button:hover {
+  background: #b80710;
+}
+
+.genre-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.genre-list th,
+.genre-list td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #303030;
+}
+
+.genre-list th {
+  background: #242424;
+  color: #aaa;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.genre-list td {
+  font-size: 13px;
+}
+
+.editGenreBtn,
+.deleteGenreBtn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.editGenreBtn {
+  background-color: transparent;
+  color: white;
+  border: 1px solid gray;
+}
+
+.deleteGenreBtn {
+  background-color: #e50914;
+  color: white;
+}
+
+.editGenreBtn:hover {
+  background-color: #303030;
+}
+
+.deleteGenreBtn:hover {
+  background-color: #b80710;
+}
+
+@media (max-width: 768px) {
+  .genre-management {
+    grid-template-columns: 1fr;
+  }
 }
