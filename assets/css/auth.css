@@ -10,9 +10,7 @@
 .register-card {
   width: 100%;
   max-width: 500px;
-
   padding: 30px;
-
   background-color: #151515;
   border: 1px solid #303030;
   border-radius: 10px;
@@ -129,6 +127,37 @@
 
 .register-footer a:hover {
   text-decoration: underline;
+}
+
+.error-message {
+  background-color: #351416;
+  border: 1px solid #e50914;
+  border-radius: 5px;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+.error-message p {
+  color: #ff8c8c;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remember-me input {
+  accent-color: #e50914;
+  cursor: pointer;
+}
+
+.remember-me label {
+  color: #cccccc;
+  font-size: 12px;
+  cursor: pointer;
 }
 
 @media (max-width: 550px) {
