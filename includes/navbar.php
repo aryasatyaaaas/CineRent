@@ -70,7 +70,7 @@ $userId = $_SESSION['user_id'] ?? null;
 
         <?php else: ?>
 
-            <a href="<?= $baseUrl ?>/<?= $role === 'Admin' ? 'admin' : 'member' ?>/profile.php">
+            <a href="<?= $baseUrl ?>/<?= $role === 'Admin' ? 'admin' : 'member' ?>/profile.php">🙍‍♂️
                 <?= htmlspecialchars($username) ?>
             </a>
 

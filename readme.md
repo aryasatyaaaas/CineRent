@@ -1,0 +1,1 @@
+CineRent adalah aplikasi web penyewaan DVD/Blu-ray berbasis PHP dan MySQL. Member bisa menelusuri katalog film, memasukkan film ke keranjang, dan melakukan checkout untuk menyewa. Admin mengelola film, genre, pengguna, dan transaksi penyewaan lewat dashboard. Aplikasi punya tiga role (Guest, Member, Admin) dan menjalankan semua operasi CRUD lewat HTTP request.
