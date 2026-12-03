@@ -29,7 +29,7 @@ require_once __DIR__ . '/../includes/admin-auth.php'
                 <div href="" class="manage-menu-button"><a href="manage-film.php">Manage Film</a></div>
                 <div href="" class="manage-menu-button"><a href="manage-genres.php">Manage Genres</a></div>
                 <div href="" class="manage-menu-button"><a href="manage-users.php">Manage Users</a></div>
-                <div href="" class="manage-menu-button"><a href="">Manage Rentals</a></div>
+                <div href="" class="manage-menu-button"><a href="manage-rentals.php">Manage Rentals</a></div>
             </div>
         </div>
     </main>
