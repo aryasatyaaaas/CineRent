@@ -208,3 +208,257 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
+/* manage users */
+.user-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.summary-card {
+  background: #151515;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-card span {
+  color: #888;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.summary-card strong {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.success-message {
+  background-color: #10261a;
+  border: 1px solid #1f9d55;
+  border-radius: 5px;
+  padding: 12px;
+  margin-bottom: 20px;
+  color: #7ee2a8;
+  font-size: 13px;
+}
+
+.error-message {
+  background-color: #351416;
+  border: 1px solid #e50914;
+  border-radius: 5px;
+  padding: 12px;
+  margin-bottom: 20px;
+}
+
+.error-message p {
+  color: #ff8c8c;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.user-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.user-search-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.user-search-form input,
+.user-search-form select {
+  padding: 9px 11px;
+  background: #242424;
+  color: white;
+  border: 1px solid #3a3a3a;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.user-search-form input {
+  min-width: 220px;
+}
+
+.user-search-form button {
+  padding: 9px 16px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.user-search-form button:hover {
+  background: #b80710;
+}
+
+.reset-filter {
+  color: #888;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.reset-filter:hover {
+  color: #e50914;
+  text-decoration: underline;
+}
+
+.user-list table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.user-list th,
+.user-list td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #303030;
+  white-space: nowrap;
+}
+
+.user-list th {
+  background: #242424;
+  color: #aaa;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.user-list td {
+  font-size: 13px;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.role-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.role-pill.admin {
+  background: #e50914;
+  color: #ffffff;
+}
+
+.role-pill.member {
+  background: #2b2b2b;
+  color: #bbbbbb;
+  border: 1px solid #3a3a3a;
+}
+
+.self-tag {
+  color: #e50914;
+  font-size: 11px;
+}
+
+.user-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.user-actions form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.user-actions select {
+  padding: 6px 8px;
+  background: #242424;
+  color: white;
+  border: 1px solid #3a3a3a;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.editUserBtn,
+.deleteUserBtn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.editUserBtn {
+  background-color: transparent;
+  color: white;
+  border: 1px solid gray;
+}
+
+.editUserBtn:hover {
+  background-color: #303030;
+}
+
+.deleteUserBtn {
+  background-color: #e50914;
+  color: white;
+}
+
+.deleteUserBtn:hover {
+  background-color: #b80710;
+}
+
+.self-note {
+  color: #666;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.pagination a,
+.pagination span {
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  text-decoration: none;
+  border: 1px solid #303030;
+  color: #ccc;
+}
+
+.pagination a:hover {
+  background: #242424;
+  color: #ffffff;
+}
+
+.pagination .active {
+  background: #e50914;
+  border-color: #e50914;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .user-summary {
+    grid-template-columns: 1fr;
+  }
+}
